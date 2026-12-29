@@ -22,3 +22,7 @@ These datasets are editorial reference material, not experimental findings, peer
 ## Atıf ve lisans / Citation and license
 
 Yayımcı / Publisher: AnkaOutdoor — https://www.ankaoutdoor.com/ . Sürüm 1.0, 26 Aralık 2026. Alıntı ve yeniden kullanımda ilgili Zenodo DOI numarasını, AnkaOutdoor adını ve [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) lisansını belirtin; değişiklikleri açıklayın. Kaynak makalelerin tamamı, marka işaretleri ve kaynak görseller bu lisansın kapsamına dahil değildir. Ayrıntı: [LICENSE.md](LICENSE.md).
+
+## İlgili teknik referans merkezi / Related editorial reference
+
+[Bıçak, Çakı ve Bushcraft — Açık Veri ve Teknik Referans Kümesi](https://www.ankaoutdoor.com/sayfa/bicak-caki-bushcraft-acik-veri) — 44 kaydın kapsamını, kaynak rehberleri ve atıf bilgilerini açıklayan AnkaOutdoor sayfası. This companion page is an editorial reference, not an additional dataset; cite the Zenodo DOI above for the archived data.
